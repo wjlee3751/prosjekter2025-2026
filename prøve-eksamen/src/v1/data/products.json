@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "productName": "Xbox360",
+    "price": 2500,
+    "description": "A gaming machine"
+  },
+  {
+    "id": 2,
+    "productName": "PlayStation4",
+    "price": 3000,
+    "description": "Another gaming machine"
+  },
+  {
+    "id": 3,
+    "productName": "Nintendo Switch",
+    "price": 2800,
+    "description": "A handheld gaming console"
+  }
+]

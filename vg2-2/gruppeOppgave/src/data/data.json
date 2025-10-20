@@ -1,0 +1,50 @@
+[
+    {   
+        "id": 1,
+        "imagesrc" : "https://placehold.co/80x40",
+        "title" : "example",
+        "availability" : "Tilgjengelig",
+        "price" : "kr 69,00",
+        "content" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce interdum varius rutrum. Aenean a pulvinar nisi. Aenean ex lectus, euismod sed sodales sit amet, vestibulum at neque. In faucibus nisi vestibulum turpis cursus varius. Nam pharetra id eros a gravida. Duis et lacus nunc. Sed quis ante condimentum, placerat turpis venenatis, lacinia metus."
+    },
+    {
+        "id": 2,
+        "imagesrc" : "https://placehold.co/80x40",
+        "title" : "example2",
+        "availability" : "Tilgjengelig",
+        "price" : "kr 00,69",
+        "content" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce interdum varius rutrum. Aenean a pulvinar nisi. Aenean ex lectus, euismod sed sodales sit amet, vestibulum at neque. In faucibus nisi vestibulum turpis cursus varius. Nam pharetra id eros a gravida. Duis et lacus nunc. Sed quis ante condimentum, placerat turpis venenatis, lacinia metus."
+    },
+    {
+        "id": 3,
+        "imagesrc" : "https://placehold.co/80x40",
+        "title" : "example3",
+        "availability" : "Utilgjengelig",
+        "price" : "kr 04,20",
+        "content" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce interdum varius rutrum. Aenean a pulvinar nisi. Aenean ex lectus, euismod sed sodales sit amet, vestibulum at neque. In faucibus nisi vestibulum turpis cursus varius. Nam pharetra id eros a gravida. Duis et lacus nunc. Sed quis ante condimentum, placerat turpis venenatis, lacinia metus."
+    },
+    {
+        "id": 4,
+        "imagesrc" : "https://placehold.co/80x40",
+        "title" : "example4",
+        "availability" : "Utilgjengelig",
+        "price" : "kr 04,20",
+        "content" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce interdum varius rutrum. Aenean a pulvinar nisi. Aenean ex lectus, euismod sed sodales sit amet, vestibulum at neque. In faucibus nisi vestibulum turpis cursus varius. Nam pharetra id eros a gravida. Duis et lacus nunc. Sed quis ante condimentum, placerat turpis venenatis, lacinia metus."
+    },
+    {
+        "id": 5,
+        "imagesrc" : "https://placehold.co/80x40",
+        "title" : "example2",
+        "availability" : "Tilgjengelig",
+        "price" : "kr 00,69",
+        "content" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce interdum varius rutrum. Aenean a pulvinar nisi. Aenean ex lectus, euismod sed sodales sit amet, vestibulum at neque. In faucibus nisi vestibulum turpis cursus varius. Nam pharetra id eros a gravida. Duis et lacus nunc. Sed quis ante condimentum, placerat turpis venenatis, lacinia metus."
+    },
+    {
+        "id": 6,
+        "imagesrc" : "https://placehold.co/80x40",
+        "title" : "example2",
+        "availability" : "Tilgjengelig",
+        "price" : "kr 00,69",
+        "content" : "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Fusce interdum varius rutrum. Aenean a pulvinar nisi. Aenean ex lectus, euismod sed sodales sit amet, vestibulum at neque. In faucibus nisi vestibulum turpis cursus varius. Nam pharetra id eros a gravida. Duis et lacus nunc. Sed quis ante condimentum, placerat turpis venenatis, lacinia metus."
+    }
+]
