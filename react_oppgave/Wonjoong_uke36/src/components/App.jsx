@@ -9,6 +9,7 @@ import React from './React'
 import Vite from './Vite'
 import Http from './Http'
 import Node from './Node'
+import Api from './Api'
 
 
 import Arrays from './grunnlegendeProgrammeringsPrinsipper/Arrays'
@@ -19,6 +20,7 @@ import Funksjoner from './grunnlegendeProgrammeringsPrinsipper/Funksjoner'
 import Kontrollflyt from './grunnlegendeProgrammeringsPrinsipper/Kontrollflyt'
 import Lokker from './grunnlegendeProgrammeringsPrinsipper/Lokker'
 import Objekter from './grunnlegendeProgrammeringsPrinsipper/Objekter'
+
 
 
 function App() {
@@ -41,6 +43,7 @@ function App() {
     <div className="nav">
       <ul>
    
+        <li><Link className='link button' to="/api">Api</Link></li>
         <li><Link className='link button' to="/variabler">Variabler</Link></li>
         <li><Link className='link button' to="/datatyper">Datatyper</Link></li>
         <li><Link className='link button' to="/kontrollflyt">Kontrollflyt</Link></li>
@@ -49,7 +52,6 @@ function App() {
         <li><Link className='link button' to="/arrays">Arrays</Link></li>
         <li><Link className='link button' to="/objekter">Objekter</Link></li>
         <li><Link className='link button' to="/arrow-funksjoner">Arrow Funksjoner</Link></li>
-        
         <li><Link className='link button' to="/react"> React </Link></li>
         <li><Link className='link button' to="/vite"> Vite </Link></li>
         <li><Link className='link button' to="/node"> Node </Link></li>
@@ -62,8 +64,9 @@ function App() {
         
  
         <Route path="/" element={<Home/>}/>
-        
 
+
+        <Route path="/api" element={<Api />} />
         <Route path="/variabler" element={<Variabler />} />
         <Route path="/datatyper" element={<Datatyper />} />
         <Route path="/kontrollflyt" element={<Kontrollflyt />} />
@@ -81,7 +84,10 @@ function App() {
         <Route path='*' element={<NoPage></NoPage>}/>
       </Routes>
     </div>
-    
+
+
+
+
     <div className="footer">
       <p>Copyright © 2025 Lee</p>
     </div>
